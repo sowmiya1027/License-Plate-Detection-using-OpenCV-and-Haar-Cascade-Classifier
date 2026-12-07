@@ -27,7 +27,7 @@ pip install opencv-contrib-python-headless matplotlib
 
 ### Step 1: Import Libraries
 - Import OpenCV for image processing.
-- Import Matplotlib for displaying images.
+- Import Matplotlib for displaying images
 
 ### Step 2: Read the Input Image
 - Load the vehicle image using `cv2.imread()`.
